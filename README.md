@@ -323,7 +323,7 @@ vybacsolution/
     └── logo.png
 ```
 
-> This repository uses a **single-file HTML build** for `index.html` - all CSS and JS are inline so the site works by just opening the file or deploying it to any static host.
+> This repository uses  **All what it needs to launch in this place** for example `index.html` -  CSS and JS are used so the site works by just opening the file or deploying it to any static host.
 
 ---
 
